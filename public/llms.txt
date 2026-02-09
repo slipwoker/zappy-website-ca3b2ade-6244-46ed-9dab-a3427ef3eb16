@@ -1,0 +1,52 @@
+# איברא — Generative Engine Optimization Map
+
+> A General business.
+
+---
+
+## Pages
+
+### Home
+https://-ca3b2ade.zappy5.app
+
+### About
+https://-ca3b2ade.zappy5.app/about
+
+### Case Studies
+https://-ca3b2ade.zappy5.app/case-studies
+
+### Contact
+https://-ca3b2ade.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://-ca3b2ade.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-ca3b2ade.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-ca3b2ade.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About איברא
+איברא is a business in the General industry.
+
+## Target Audience
+
+## Industry
+General
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-ca3b2ade.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-ca3b2ade.zappy5.app/robots.txt
